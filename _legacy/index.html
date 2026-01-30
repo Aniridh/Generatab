@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe-to-App ✨</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">✨</div>
+                <span>VIBE-TO-APP</span>
+            </div>
+
+            <div class="hero-text">
+                <h1>Dream it.<br>See it.</h1>
+                <p>Describe the feeling of your application, and our AI will instantly generate the interface, style, and structure.</p>
+            </div>
+
+            <div class="input-area">
+                <textarea 
+                    id="promptInput" 
+                    placeholder="Describe your vibe... (e.g. 'A luxury fashion brand landing page')"
+                ></textarea>
+                <button id="generateBtn" class="magic-wand-btn">
+                    ✨
+                </button>
+            </div>
+
+            <div class="intent-panel">
+                <div class="panel-header">
+                    <span>> AI Intent Classification</span>
+                    <span class="badge">JSON</span>
+                </div>
+                <div class="code-block">
+                    <pre id="jsonPreview">{
+  "vibe": "waiting...",
+  "layout": "unknown",
+  "domain": "general",
+  "visualMotifs": []
+}</pre>
+                </div>
+            </div>
+
+            <div class="presets-section">
+                <p class="section-label">TRY A VIBE</p>
+                <div class="presets-grid">
+                    <button class="preset-card" data-prompt="Bold Startup - Aggressive Growth">
+                        <span class="preset-icon">🚀</span>
+                        <div class="preset-info">
+                            <span class="preset-name">Bold Startup</span>
+                            <span class="preset-desc">AGGRESSIVE GROWTH</span>
+                        </div>
+                    </button>
+                    <button class="preset-card" data-prompt="Calm Journal - Peaceful Reflection">
+                        <span class="preset-icon">🌙</span>
+                        <div class="preset-info">
+                            <span class="preset-name">Calm Journal</span>
+                            <span class="preset-desc">PEACEFUL REFLECTION</span>
+                        </div>
+                    </button>
+                    <button class="preset-card" data-prompt="Cyber Terminal - Futuristic Data">
+                        <span class="preset-icon">🤖</span>
+                        <div class="preset-info">
+                            <span class="preset-name">Cyber Terminal</span>
+                            <span class="preset-desc">FUTURISTIC DATA</span>
+                        </div>
+                    </button>
+                    <button class="preset-card" data-prompt="Eco Nature - Organic & Fresh">
+                        <span class="preset-icon">🌿</span>
+                        <div class="preset-info">
+                            <span class="preset-name">Eco Nature</span>
+                            <span class="preset-desc">ORGANIC & FRESH</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Right Preview Area -->
+        <main class="preview-area">
+            <div class="browser-window">
+                <div class="browser-bar">
+                    <div class="window-controls">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="address-bar">
+                        https://velocity.vibe.app
+                    </div>
+                </div>
+                <div id="websitePreview" class="browser-content">
+                    <div class="empty-state">
+                        <div class="pulse-circle"></div>
+                        <p>Waiting for your imagination...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
